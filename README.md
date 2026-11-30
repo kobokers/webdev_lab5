@@ -27,7 +27,7 @@ lab_5b/
 
 ## Requirements
 
-- XAMPP (Apache, PHP 8 or later, MySQL/MariaDB)
+- XAMPP (Apache, PHP 8 or later, MySQL/MyPHPAdmin)
 - Browser
 
 ## Setup
