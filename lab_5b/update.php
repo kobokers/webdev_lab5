@@ -25,18 +25,21 @@ if (!$user) {
 ?>
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<title>Update User</title>
+    <title>Update User</title>
 </head>
+
 <body>
-<h1>Update User</h1>
-<form action="update.php" method="post">
-<input type="hidden" name="old_matric" value="<?php echo htmlspecialchars($user['matric']); ?>">
-Matric <input type="text" name="matric" value="<?php echo htmlspecialchars($user['matric']); ?>"><br>
-Name <input type="text" name="name" value="<?php echo htmlspecialchars($user['name']); ?>"><br>
-Access Level <input type="text" name="role" value="<?php echo htmlspecialchars($user['role']); ?>"><br>
-<input type="submit" value="Update">
-<a href="users.php">Cancel</a>
-</form>
+    <h1>Update User</h1>
+    <form action="update.php" method="post">
+        <input type="hidden" name="old_matric" value="<?php echo htmlspecialchars($user['matric']); ?>">
+        Matric <input type="text" name="matric" value="<?php echo htmlspecialchars($user['matric']); ?>"><br>
+        Name <input type="text" name="name" value="<?php echo htmlspecialchars($user['name']); ?>"><br>
+        Access Level <input type="text" name="role" value="<?php echo htmlspecialchars($user['role']); ?>"><br>
+        <input type="submit" value="Update">
+        <a href="users.php">Cancel</a>
+    </form>
 </body>
+
 </html>
